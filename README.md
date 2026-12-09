@@ -12,3 +12,6 @@ Projeto acadêmico focado no desenvolvimento de um jogo digital 2D, aplicando bo
 ## Competências e Conhecimentos Aplicados
 * **Técnicos:** Jogos Digitais (Godot Engine, GDScript e Design de Jogos), Qualidade de Software e PHP.
 * **Comportamentais:** Organização e atenção aos detalhes.
+
+## Links
+* [Documentação](https://drive.google.com/file/d/1JEvgQp5Zj95nhmVKC7ZbcKXhoBN0AyPw/view?usp=drivesdk)
