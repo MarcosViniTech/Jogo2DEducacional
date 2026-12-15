@@ -15,5 +15,5 @@ Projeto acadêmico focado no desenvolvimento de um jogo digital 2D, aplicando bo
 
 ## Links
 * [Documentação](https://drive.google.com/file/d/1JEvgQp5Zj95nhmVKC7ZbcKXhoBN0AyPw/view?usp=drivesdk)
-* [Jogo].
-(marcosvinitech.github.io/Jogo2DEducacional)
+* [Jogo]
+(https://marcosvinitech.github.io/Jogo2DEducacional/)
